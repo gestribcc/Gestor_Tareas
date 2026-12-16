@@ -8,7 +8,7 @@
 // ============================================================================
 // 1. CONFIGURACIÓN DE SUPABASE (Rellena estos dos valores con los de tu panel)
 // ============================================================================
-const SUPABASE_URL = 'https://wdqvbpviqfumhrrnziyb.supabase.co/rest/v1/';
+const SUPABASE_URL = 'https://wdqvbpviqfumhrrnziyb.supabase.co';
 const SUPABASE_ANON_KEY = 'sb_publishable_thv03ttdNHlK3UexQw15dg_f6uANg1C';
 
 const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
